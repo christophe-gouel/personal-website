@@ -65,7 +65,7 @@ Gouel C. (2025)\
 
 [**Interest Rate Dynamics and Commodity Prices**](https://doi.org/10.1016/j.jet.2024.105915)\
 <u>Gouel C.</u>, Ma Q., and Stachurski J. (2024)\
-**Journal of Economic Theory**, 222, 105915. \[[Programs](https://doi.org/10.57745/JV1JR6), [Pre-print](https://www.cepii.fr/CEPII/fr/publications/wp/abstract.asp?NoDoc=13921)\]
+**Journal of Economic Theory**, 222, 105915. \[[Appendix](https://hal.inrae.fr/hal-04709125v1/file/cp-online-appendix.pdf), [Programs](https://doi.org/10.57745/JV1JR6), [Post-print](https://hal.inrae.fr/hal-04709125v1/document)\]
 <details>
   <summary>Abstract</summary>
   In economic studies and popular media, interest rates are routinely cited as a major factor behind commodity price fluctuations. At the same time, the transmission channels are far from transparent, leading to long-running debates on the sign and magnitude of interest rate effects. Purely empirical studies struggle to address these issues because of the complex interactions between interest rates, prices, supply changes, and aggregate demand. To move this debate to a solid footing, we extend the competitive storage model to include stochastically evolving interest rates. We establish general conditions for existence and uniqueness of solutions and provide a systematic theoretical and quantitative analysis of the interactions between interest rates and prices.

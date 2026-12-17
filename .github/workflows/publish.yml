@@ -26,10 +26,6 @@ jobs:
       - name: Set up Quarto
         uses: quarto-dev/quarto-actions/setup@v2
 
-      # - name: Install Quarto Extensions
-      #   run: |
-      #     quarto add --no-prompt mcanouil/quarto-iconify
-
       - name: Render
         uses: quarto-dev/quarto-actions/render@v2
 
@@ -39,7 +35,7 @@ jobs:
           paths: index.html
           serverRoot: _site
           recurse: true
-          linksToSkip: "https://scholar.google.com/.*, https://www.linkedin.com/.*"
+          linksToSkip: "https://scholar.google.com/.*, https://www.linkedin.com/.*, https://entrepot.recherche.data.gouv.fr/.*"
           retryErrors: true
           timeout: 30000
           verbosity: INFO

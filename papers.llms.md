@@ -62,7 +62,7 @@ Climate change impacts on agriculture are mostly estimated by supply-side reduce
 
 [**Interest Rate Dynamics and Commodity Prices**](https://doi.org/10.1016/j.jet.2024.105915)\
 *Gouel C.*, Ma Q., and Stachurski J. (2024)\
-**Journal of Economic Theory**, 222, 105915. \[[Programs](https://doi.org/10.57745/JV1JR6), [Pre-print](https://www.cepii.fr/CEPII/fr/publications/wp/abstract.asp?NoDoc=13921)\]
+**Journal of Economic Theory**, 222, 105915. \[[Appendix](https://hal.inrae.fr/hal-04709125v1/file/cp-online-appendix.pdf), [Programs](https://doi.org/10.57745/JV1JR6), [Post-print](https://hal.inrae.fr/hal-04709125v1/document)\]
 
 Abstract
 

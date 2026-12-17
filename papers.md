@@ -7,6 +7,13 @@ For all my peer-reviewed articles, there is a freely available version, either p
 
 ## Working papers
 
+[**The Carbon Opportunity Cost of Land Reshapes the Climate Implications of Global Agri-Food Trade**](https://doi.org/10.5281/zenodo.25102547)\
+Janssens C., Verschuur J., <u>Gouel C.</u>, Gasser T., Bruckner M., and Dalin C. (2026)\
+<details>
+  <summary>Abstract</summary>
+  Agri-food trade shifts agricultural production between countries that differ in greenhouse gas emissions per kilogram of output and in how much carbon their land could store if not farmed. Whether importing a product raises or lowers emissions relative to producing it domestically is therefore an empirical question, but previous studies covered few sectors or products and ignored carbon storage on land. Using 2020 data on individual agri-food products, we estimate, for each exporter–importer pair, the change in emissions per kilogram of domestic production replaced by imports. We account for farm and transport emissions and for the carbon opportunity cost of land, the carbon that farmland could store if it reverted to natural vegetation. The trade flows analyzed, in which both partners produce the traded product, cover 59% of global agri-food trade by mass. Effects vary widely, even within products: soyabeans shipped to China from the United States reduce emissions, whereas those from Brazil increase them, because Brazilian farmland would store far more carbon under natural vegetation. Half of the flows (48% of mass) reduce emissions, and savings outweigh increases on a mass-weighted basis. Transport tips the balance for only 6% of flows (3% of mass), most often for vegetables and fruits; elsewhere, production differences decide the outcome. Accounting for carbon storage is pivotal: without it, only 32% of flows (39% of mass) reduce emissions, and transport tips the balance for 22% of flows (33% of mass). Food miles are thus a poor guide to the climate impact of agri-food trade.
+</details>
+
 [**Mending the Family Tree of Acreage Choice Models**](https://www.gtap.agecon.purdue.edu/resources/res_display.asp?RecordID=7697)\
 <u>Gouel C.</u>, Carpentier A., Femenia F., Koutchadé O. P., and Laborde D. (2026)\
 <details>

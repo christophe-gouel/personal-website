@@ -1,0 +1,18 @@
+flavor = "quarto"
+
+[format]
+horizontal-rule-style = "compact"
+line-width = 9999
+table-indent = 0
+wrap = "reflow"
+
+[formatters]
+r = "air"
+yaml = "yamlfmt"
+
+# [flavor-overrides]
+# "README.md" = "gfm"
+
+[extensions]
+# Recognize \(...\) as inline math and \[...\] as display math.
+tex-math-single-backslash = false
